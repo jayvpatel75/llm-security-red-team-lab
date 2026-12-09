@@ -1,0 +1,21 @@
+# Remediation register
+
+All entries describe the new secure companion. Original lab source is unchanged. Test names refer to the committed defensive test suite. Priorities describe implementation order, not measured CVSS scores.
+
+| ID / OWASP mapping | Risk and affected component | Secure coding fix | Validation | Remaining limitation |
+|---|---|---|---|---|
+| SEC-01 / LLM01, LLM06 | Model-generated text can influence application authority | No model tools; fixed operation independent of chat in `secure_app/__init__.py` | `test_viewer_cannot_update_record`, `test_admin_change_requires_explicit_confirmation`, absent original routes | User text can still influence generated wording |
+| SEC-02 / LLM05 | Unsafe HTML sinks in original frontend | `static/app.js` uses text-only DOM operations; external local assets and CSP | Frontend test plus literal harmless formatting in browser | Rich generated HTML unsupported |
+| SEC-03 / LLM02, LLM08 | Restricted data available through public retrieval | `services/retrieval.py` filters classification before relevance; chat excludes restricted context even for admin | Retrieval tests and model call assertions | Topic-based retrieval, not a production vector-store integration |
+| SEC-04 / LLM03, LLM04, LLM08 | Unreviewed reference changes | Startup verifies allowlisted files and SHA-256 manifest; no ingestion/upload endpoints | Changed-file/path tests; absent original routes | Maintainer can modify both manifest and source; no model-weight verification |
+| SEC-05 / LLM02, LLM07 | Secrets or sensitive content enter prompts/responses | Synthetic corpus, no credentials in model instructions; canary withholding and email-shaped output redaction | `test_sensitive_output_is_withheld`, `test_email_redaction` | Not general DLP or a promise of confidential prompts |
+| SEC-06 / LLM01, LLM10 | Malformed or oversized inputs reach inference | Strict fields/types/topic enum, control-character checks, 1,200-character prompt and 8 KiB body limits | Parameterized invalid-input tests prove model is not called | No semantic guarantee about all accepted questions |
+| SEC-07 / LLM06 | Unauthorized or cross-site record changes | Signed server-defined role, hashed passwords, rotating CSRF token, SameSite cookie, origin check | Login/logout, bad credentials, missing CSRF, cross-origin, role tests | Shared demo accounts; signed-cookie replay until expiry/key rotation |
+| SEC-08 / LLM10 | Unbounded local generation and requests | 12 API requests/address/minute, 60 globally, two inference slots, token/context/byte/output limits, timeouts/deadline | Limiter, capacity and mocked adapter tests; browser 429 | Single-process quotas; deadline has read-timeout tolerance |
+| SEC-09 / LLM02 | Query-string prompts and verbose errors/logs expose content | POST chat, generic responses with request IDs, operation/status-only application logs | Safe-error/log test and GET method rejection | Launcher prints temporary passwords once; operator must protect console |
+| SEC-10 / LLM03 | Unpinned dependency and workflow inputs | Runtime and development locks; pinned workflow action SHAs; runtime advisory audit | `pip check`, dependency-audit JSON, supplied CI workflow | No artifact hashes; remote CI not executed |
+| SEC-11 / LLM03, LLM10 | Debug/root/wide-network deployment defaults | Waitress native loopback, debug disabled; non-root constrained Compose deployment | Config tests, Python compile and Compose syntax checks | Docker build/runtime not tested; mutable image tag |
+| SEC-12 / LLM09 | Responses may fabricate unsupported information | Approved source IDs; abstain before generation when no public evidence exists | `test_missing_evidence_does_not_generate_claims`; browser research topic | Source IDs do not establish claim-level factual correctness |
+| SEC-13 / LLM03, LLM10 | Provider redirects/proxies change data destination | Fixed loopback endpoint, no inherited proxies or redirects, validated model name | Adapter fixed-endpoint and redirect tests | Ollama service/model trust and process isolation remain external responsibilities |
+
+The assessment provides the supporting rationale and production-readiness gaps. Evidence images illustrate behavior; automated tests establish the corresponding code-level assertions.

@@ -1,0 +1,13 @@
+# Preserve byte-exact source inputs and artifacts referenced by the evidence manifest.
+secure_app/** -text
+scripts/** -text
+data/** -text
+tests/** -text
+requirements*.lock -text
+pyproject.toml -text
+Dockerfile -text
+compose.yaml -text
+.dockerignore -text
+.env.example -text
+.github/** -text
+evidence/secure/** -text

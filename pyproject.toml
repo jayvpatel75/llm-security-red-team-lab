@@ -1,0 +1,11 @@
+[project]
+name = "llmgoat-secure-engineering"
+version = "0.1.0"
+description = "A defensive LLM application engineering portfolio inspired by LLMGoat"
+requires-python = ">=3.11"
+dependencies = ["Flask==3.1.3", "requests==2.34.2", "waitress==3.0.2"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests/unit", "tests/integration"]
+pythonpath = ["."]
+addopts = "-ra"
