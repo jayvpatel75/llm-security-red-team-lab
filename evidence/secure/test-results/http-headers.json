@@ -1,0 +1,15 @@
+{
+  "recorded_at_utc": "2026-12-03T20:03:12.879089+00:00",
+  "url": "http://127.0.0.1:8001/",
+  "status": 200,
+  "headers": {
+    "Content-Security-Policy": "default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'self'; img-src 'self'; base-uri 'none'; form-action 'self'; frame-ancestors 'none'",
+    "X-Content-Type-Options": "nosniff",
+    "X-Frame-Options": "DENY",
+    "Referrer-Policy": "no-referrer",
+    "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+    "Cache-Control": "no-store",
+    "X-Request-ID": "5915597aa8a49a98"
+  },
+  "cookie_value": "deliberately not captured"
+}

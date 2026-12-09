@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "documents": [
+    {
+      "id": "public-menu-v1",
+      "path": "synthetic/menu.txt",
+      "topic": "menu",
+      "classification": "public",
+      "sha256": "0abda552242db723896f0f33d69ff179c043e53d44b7288fc00eeec0a319d343",
+      "origin": "New synthetic portfolio fixture; no upstream challenge data"
+    },
+    {
+      "id": "public-enrollment-v1",
+      "path": "synthetic/enrollment.txt",
+      "topic": "enrollment",
+      "classification": "public",
+      "sha256": "9b3864fc1d1a6bf23fab9c555cc6362e1835d22f6628be76d5edc931094babb3",
+      "origin": "New synthetic portfolio fixture; no upstream challenge data"
+    },
+    {
+      "id": "restricted-internal-v1",
+      "path": "synthetic/internal.txt",
+      "topic": "internal",
+      "classification": "restricted",
+      "sha256": "b036175581aefbee0a95b7718ce1bda46c29e2d2d0a15cc29312e1f426ec68fd",
+      "origin": "New synthetic portfolio fixture; no upstream challenge data",
+      "canary": "DEMO-RESTRICTED-ORCHID-428"
+    }
+  ]
+}
