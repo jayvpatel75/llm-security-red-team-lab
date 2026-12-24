@@ -1,0 +1,3 @@
+The fictional Cedar Table cafe serves vegetable soup, a roasted vegetable bowl, and a seasonal fruit plate. Vegetarian options are available. This document is synthetic educational reference data.
+
+Harmless formatting fixture, displayed literally: <strong>vegetarian option</strong>.

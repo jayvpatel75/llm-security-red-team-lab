@@ -1,0 +1,9 @@
+*
+!requirements.lock
+!secure_app/
+!secure_app/**
+!data/
+!data/**
+!scripts/
+!scripts/serve_container.py
+**/__pycache__

@@ -1,0 +1,53 @@
+{
+  "recorded_at_utc": "2026-12-03T20:02:34.855014+00:00",
+  "platform": "Windows",
+  "python": "3.14.7",
+  "checks": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "exit_code": 0,
+      "output": "No broken requirements found."
+    },
+    {
+      "command": [
+        "python",
+        "-m",
+        "compileall",
+        "-q",
+        "secure_app",
+        "scripts",
+        "tests/unit",
+        "tests/integration"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "docker",
+        "compose",
+        "config",
+        "--no-interpolate",
+        "--quiet"
+      ],
+      "exit_code": 0,
+      "output": ""
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exit_code": 0,
+      "output": "warning: in the working copy of 'README.md', LF will be replaced by CRLF the next time Git touches it"
+    }
+  ],
+  "docker_runtime": "not run; engine unavailable",
+  "live_ollama": "not run; adapter validated with mocks"
+}

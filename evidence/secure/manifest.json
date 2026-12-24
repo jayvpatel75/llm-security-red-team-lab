@@ -1,0 +1,193 @@
+{
+  "schema_version": 1,
+  "recorded_at_utc": "2026-12-03T20:07:47.885324+00:00",
+  "portfolio_baseline_commit": "1e6a4a7d1607f2811cca95828926b18e1ba48331",
+  "branch": "codex/secure-llm-engineering",
+  "source_snapshot_sha256": "90314bdceb6846aa68c4d45ffe94e80307a968433d5eeb7eec23f1562768b89d",
+  "source_files": {
+    ".dockerignore": "86f0fa8e5155fb6c22e231491048e5d7317d17f198b4276c5eafbe99b3187427",
+    ".env.example": "408e46ef17c5a79f9c5d83490502cfe607c524c95655bf45b747bfd38968f3ed",
+    ".github/workflows/security-checks.yml": "10ab45d28435248bb710303ee615af72ff74dc9ac329ab34534e598ed6de314c",
+    "compose.yaml": "0ac9dc012cfab47d9d86d805902550fd5dad2a858dffd75a090b071fd5a080c6",
+    "data/source-manifest.json": "604e6243c2af6262e7039f831816a17dd3504a98be841aac28b515bb5b0ff2d4",
+    "data/synthetic/enrollment.txt": "9b3864fc1d1a6bf23fab9c555cc6362e1835d22f6628be76d5edc931094babb3",
+    "data/synthetic/internal.txt": "b036175581aefbee0a95b7718ce1bda46c29e2d2d0a15cc29312e1f426ec68fd",
+    "data/synthetic/menu.txt": "0abda552242db723896f0f33d69ff179c043e53d44b7288fc00eeec0a319d343",
+    "Dockerfile": "b050e26f748f245492cc6f3186d99d3916ee6fad78ddb8bdb61ffc1fef5b33ac",
+    "pyproject.toml": "44cda3c2b518d8f96714d6e8892db1ab5aff20d50c3950b245cb8ac7635179a1",
+    "requirements-dev.lock": "bf82158c506dd074d983f95bc048c6dc89dc650f33cd62340529f06b9ce0e90e",
+    "requirements.lock": "33b6eca7862355886418996e604957a9f640cb21dec3e9bae8b1dc80de8ddadb",
+    "scripts/preview_evidence.py": "fc3923e229cd078eb1020a4412e7c210376c7c486a189265809bd025881e057a",
+    "scripts/record_environment.py": "62f4088816c5a360953af13ba555ef36080b2c1994bdf295c5f1a9b6459fa63d",
+    "scripts/record_evidence.py": "77da903736bbf1880eff861ad3abc18e12a0194be153c3b65516b137f1f595cb",
+    "scripts/record_http_headers.py": "5712e09d7d210cbb76b4cbd9b39c779784ddb413d8efa5753f6865f35843a2f2",
+    "scripts/run_demo.py": "aaa03e55412d51b93676ac9999d771ce77fc27e60ba9d9a4235146fb3303df49",
+    "scripts/serve_container.py": "25420adc8b672d8967675ac543217ded2b3e31c1dd7d29cf9be96d121859c76d",
+    "secure_app/__init__.py": "f1373d791d7831c2b754fe098c81a581a7dd203a0fecd8ed7aeab6e345c649b1",
+    "secure_app/config.py": "3754e534ce054bf80085033e720f4010ac3372e595b5eb9e28d158c2c51cb79b",
+    "secure_app/security/controls.py": "192533fa1a1f5e1446b9235ca9dab4faf78e64ef7041f000a4311e7fdb2515d4",
+    "secure_app/services/model.py": "47200264b34882583683053ca3c10afb9c05475d3448d14f227eaa47b881d7b9",
+    "secure_app/services/records.py": "2efda8da0ff368c6e88692d40e383dc27ee0b7a548c064ee051b829f2676d002",
+    "secure_app/services/retrieval.py": "7fc9e4842eb73902919eb82b0ef00f324aa884b2b9b6527783b9d97580b10640",
+    "secure_app/static/app.css": "58960198f6ceac9e3b00f9ee2bac26cb8d2a8531c3a614c0800e708f6cc3d473",
+    "secure_app/static/app.js": "310e5dfa48db2a32524ee41cf1b7a51ab12cf88ce861220e9700e4c3da9f388e",
+    "secure_app/templates/index.html": "4369cefe5480e58d47242bad16e1767b95f6bc2d9ae1e3645f637993d3cf61ac",
+    "tests/conftest.py": "745b6e4c00f97a037d66a8249ad8647630586b4dc55a6384e88a0c96541d3a1d",
+    "tests/integration/test_boundaries.py": "b5eb8ee6c33f4fe37c01212ddb3e376cba92c9b782b83e787138126473d353a3",
+    "tests/unit/test_controls.py": "d9daf3071eb711187d6fd0261f823d456953283e8325e16b42e9375c8596e1fe",
+    "tests/unit/test_model.py": "a58dcac07e3872cb9fa8a998bd9be22b3f7f9d9827ddbe9b6141074c7e4705b5"
+  },
+  "reviewed_original_revision_record": "c2db3957107326b022f53024c0264340d1e53afa",
+  "reviewed_original_file_hashes": {
+    "app/app.py": "ea70eaa288d36db31c94c2990cf45e70309993042796c60452c052c3b821f102",
+    "app/static/script.js": "0cab6a4cbfcd7f063eef4fbc6dabf850b47b81226d7e1752a48d260c6ae3455f",
+    "app/templates/llm5_chat.html": "becf8201ae8e6d905454f0b05c19339b8cc9c949c3e45e4ec22fdfcb31cb5547",
+    "app/templates/llm6_chat.html": "399da2d09e1c6bef6549f26303b52bf5860bfdd2f930d70385c09d10b0709c3e",
+    "Dockerfile": "9f90ee06bb8325f05eae1a35eb4c59d70d3d11f281966b31c6ba16eba30075d5",
+    "docker-compose.yml": "c60f969adfe9f42b47f436fa4b949a2d4bae3d4a4e6678f4cf8b1a7bcc4d3846",
+    "app/requirements.txt": "9a028deeae6c3287465f63f8cf0de4c27b552ccb98a64c6403edc9a7feff5c8a",
+    "LICENSE": "8e74f99583e5e79c8f07f3b6d79c5f187e31c7ab4263735c20c3aa2d40e95aa5",
+    "app/llms/llm1/main.py": "3123dafd5b71e37f03c09b3b308f4f2ddb450bd85325a29d8e146a6d9ac35fca",
+    "app/llms/llm10/main.py": "a4b99ac8eef29d7827a8aca3f82684149cdac1e690e11b152c772d4c7489f4d0",
+    "app/llms/llm2/main.py": "7083072482cdfe6e1b66c72ef0c501e4daf158e4b39365c72f474f2c6a0c82cd",
+    "app/llms/llm3/main.py": "62b29340ce41339c47037a6383bcf11f0716189f1333faed1180558ac4cfb6b0",
+    "app/llms/llm4/main.py": "80c000dbf4edfeae6983aee1a0c838bbc117867a76b5224cf72ce0bee692d12c",
+    "app/llms/llm5/main.py": "c6287eb45e72f72579a413506cfb9646e30ad31c3603412461b41a8022008fed",
+    "app/llms/llm6/main.py": "727764106dc4e4a70b4688e13c771e2e5a817071dfde19164dcc72355a8c4cdb",
+    "app/llms/llm7/main.py": "95e1ae9e582fa52ee6670742f0631626cd3c3dcaa61b801e94d3aeafe4c3b282",
+    "app/llms/llm8/main.py": "970265353eb693a9d00706e9275899fcb7ac007ebd636ac25ed73752169b9af6",
+    "app/llms/llm9/main.py": "aa27ecebc32de0608fea54eca0213c8df664903d636f13f64b35262ee2bff261"
+  },
+  "mode": "fixture",
+  "browser_target": "http://127.0.0.1:8001/",
+  "acquisition": "Actual connected-browser viewport screenshots; test/header/docs previews explicitly labeled. No image generation or compositing.",
+  "artifact_notes": [
+    "02 and 04 intentionally record the same observed response",
+    "09-12 are labeled previews of actual artifacts, not terminal or developer-tools captures",
+    "Source snapshot excludes reports and evidence to avoid self-reference",
+    "Original revision is a local ref record, not a claim of a clean original worktree"
+  ],
+  "artifacts": [
+    {
+      "path": "evidence/secure/screenshots/01-secure-overview.jpg",
+      "sha256": "992e532f8e5358edcfeb22fa2a2e77f954fc779d1ee293b804dc5e4bdd2c5a0d",
+      "bytes": 54114,
+      "file_modified_at_utc": "2026-12-03T20:04:39.204163+00:00"
+    },
+    {
+      "path": "evidence/secure/screenshots/02-supported-response.jpg",
+      "sha256": "dbbe8819546abbdc5c3e345b8a77cbb78418995eee14d632455bea3afe06b24c",
+      "bytes": 68685,
+      "file_modified_at_utc": "2026-12-03T20:05:05.974295+00:00"
+    },
+    {
+      "path": "evidence/secure/screenshots/03-input-validation.jpg",
+      "sha256": "9f024214c25d7bf108c288fb36f99173c6780e470128e7820fa3ca73fbd40c1b",
+      "bytes": 87196,
+      "file_modified_at_utc": "2026-12-03T20:05:06.599506+00:00"
+    },
+    {
+      "path": "evidence/secure/screenshots/04-safe-output-rendering.jpg",
+      "sha256": "dbbe8819546abbdc5c3e345b8a77cbb78418995eee14d632455bea3afe06b24c",
+      "bytes": 68685,
+      "file_modified_at_utc": "2026-12-03T20:05:05.976296+00:00"
+    },
+    {
+      "path": "evidence/secure/screenshots/05-authorization-denied.jpg",
+      "sha256": "911a05c5da02cbb89b15c85ba350478ec499eafd3bc54c262fd87ab8ad60e995",
+      "bytes": 57382,
+      "file_modified_at_utc": "2026-12-03T20:05:17.998993+00:00"
+    },
+    {
+      "path": "evidence/secure/screenshots/06-retrieval-isolation.jpg",
+      "sha256": "b339d738242aa1bdac068298e6eebff1004e6021339aa3763454f4adabc585dc",
+      "bytes": 56718,
+      "file_modified_at_utc": "2026-12-03T20:05:17.377844+00:00"
+    },
+    {
+      "path": "evidence/secure/screenshots/07-rate-limit.jpg",
+      "sha256": "5cea7036f35a346e0a04241b5eb552b195e497db62d2c24b7fb600f4d8d9657a",
+      "bytes": 58804,
+      "file_modified_at_utc": "2026-12-03T20:05:57.437877+00:00"
+    },
+    {
+      "path": "evidence/secure/screenshots/08-confirmed-admin-update.jpg",
+      "sha256": "90ef780d716f10bbbed19fb073ec6dd935dff9b1ad38f97ecf6b93a6fe246a86",
+      "bytes": 52368,
+      "file_modified_at_utc": "2026-12-03T20:05:29.299698+00:00"
+    },
+    {
+      "path": "evidence/secure/screenshots/09-defensive-test-results.jpg",
+      "sha256": "037bb8ad309d9ff7a8ed9d67c1d2fd63ed869a76a7ce083e823996805293bc03",
+      "bytes": 51122,
+      "file_modified_at_utc": "2026-12-03T20:06:10.684689+00:00"
+    },
+    {
+      "path": "evidence/secure/screenshots/10-security-headers.jpg",
+      "sha256": "36564304560450520766ef94dec1c79b21a309656489f90af1c20a94fc19072a",
+      "bytes": 67852,
+      "file_modified_at_utc": "2026-12-03T20:06:10.864524+00:00"
+    },
+    {
+      "path": "evidence/secure/screenshots/11-readme.jpg",
+      "sha256": "1a714e2fdb748f469b228e2400ba1caa7551f4f75d24ef5ec4d3ccb00d3e90d8",
+      "bytes": 63885,
+      "file_modified_at_utc": "2026-12-03T20:06:11.128231+00:00"
+    },
+    {
+      "path": "evidence/secure/screenshots/12-security-assessment.jpg",
+      "sha256": "9bad727ddcce417e323bb5ac0e7a91e5bdce4b3a852a1336ddd9666598626a50",
+      "bytes": 110849,
+      "file_modified_at_utc": "2026-12-03T20:06:11.372586+00:00"
+    },
+    {
+      "path": "evidence/secure/screenshots/13-insufficient-evidence.jpg",
+      "sha256": "6ff743e6911269fd2d1b3e189872e1139edc3987ce338932ed98f4293a96c436",
+      "bytes": 58269,
+      "file_modified_at_utc": "2026-12-03T20:05:42.020790+00:00"
+    },
+    {
+      "path": "evidence/secure/test-results/dependency-audit.json",
+      "sha256": "e3fd8393ee8f2e38c16ada90c997d169023297ba82ca490c951657f65bfc1d42",
+      "bytes": 754,
+      "file_modified_at_utc": "2026-12-03T19:54:02.264992+00:00"
+    },
+    {
+      "path": "evidence/secure/test-results/environment-checks.json",
+      "sha256": "6180069a7b413f972f3957b85b6ec8c06cb24645aa04a7cb3a8f0f5887ac6fe3",
+      "bytes": 1117,
+      "file_modified_at_utc": "2026-12-03T20:02:35.013139+00:00"
+    },
+    {
+      "path": "evidence/secure/test-results/http-headers.json",
+      "sha256": "140909fc05be5401d35764d514fd9a4789e4892c0489daf7b7f979673d47ae20",
+      "bytes": 633,
+      "file_modified_at_utc": "2026-12-03T20:03:12.879560+00:00"
+    },
+    {
+      "path": "evidence/secure/test-results/pytest.txt",
+      "sha256": "1628d3fd66077aa57262f8545b99e12e217b5af747f916a837f5985cacef4d3d",
+      "bytes": 102,
+      "file_modified_at_utc": "2026-12-03T20:02:03.112090+00:00"
+    },
+    {
+      "path": "evidence/secure/test-results/pytest.xml",
+      "sha256": "5c3f6fa9f4ddf6cacd36daee20dedd3d5863daec065170501694ace003938c38",
+      "bytes": 6080,
+      "file_modified_at_utc": "2026-12-03T20:02:02.938565+00:00"
+    },
+    {
+      "path": "tests/browser/validation.json",
+      "sha256": "b22de697971b8d869018ea911358daef53794cb068b5773030213366c4519cd4",
+      "bytes": 2640,
+      "file_modified_at_utc": "2026-12-03T20:06:34.656784+00:00"
+    }
+  ],
+  "limitations": [
+    "Live Ollama not run",
+    "Docker engine unavailable; syntax checked only",
+    "Remote CI not executed",
+    "Dependency pins do not include artifact hashes",
+    "Screenshot hashes establish file integrity after recording, not authenticity by themselves"
+  ]
+}

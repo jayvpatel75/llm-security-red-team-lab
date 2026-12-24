@@ -1,0 +1,25 @@
+services:
+  secure-llm:
+    build: .
+    ports:
+      - "127.0.0.1:8001:8001"
+    environment:
+      APP_SECRET_KEY: ${APP_SECRET_KEY:?Set APP_SECRET_KEY}
+      VIEWER_PASSWORD: ${VIEWER_PASSWORD:?Set VIEWER_PASSWORD}
+      ADMIN_PASSWORD: ${ADMIN_PASSWORD:?Set ADMIN_PASSWORD}
+      MODEL_MODE: fixture
+      ALLOW_CONTAINER_NETWORK: "1"
+    read_only: true
+    tmpfs:
+      - /tmp:size=16m,noexec,nosuid
+      - /app/.local:uid=10001,gid=10001,size=16m,noexec,nosuid
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 256m
+    cpus: 1.0
+    pids_limit: 64
+    healthcheck:
+      test: [CMD, python, -c, "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8001/', timeout=2)"]
+      interval: 30s
+      timeout: 3s
+      retries: 3

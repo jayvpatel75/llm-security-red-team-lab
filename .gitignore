@@ -8,6 +8,8 @@ __pycache__/
 .mypy_cache/
 
 # Environment / secrets
+.local/
+.audit-cache/
 .env
 .env.*
 !.env.example

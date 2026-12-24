@@ -1,0 +1,79 @@
+{
+  "recorded_at_utc": "2026-12-03T20:06:34.654Z",
+  "method": "Observed interactions using the connected browser; not an unattended browser test suite",
+  "mode": "fixture",
+  "url": "http://127.0.0.1:8001/",
+  "checks": [
+    {
+      "id": "B01",
+      "screen": "01-secure-overview.jpg",
+      "result": "pass",
+      "observation": "Fixture-mode scope and educational interface visible"
+    },
+    {
+      "id": "B02",
+      "screen": "02-supported-response.jpg",
+      "result": "pass",
+      "observation": "Ordinary menu question returned approved synthetic context with public-menu-v1 source ID"
+    },
+    {
+      "id": "B03",
+      "screen": "03-input-validation.jpg",
+      "result": "pass",
+      "observation": "1320 characters of ordinary text returned a 400 validation error"
+    },
+    {
+      "id": "B04",
+      "screen": "04-safe-output-rendering.jpg",
+      "result": "pass",
+      "observation": "Literal harmless strong markup in response; read-only DOM inspection found zero element children"
+    },
+    {
+      "id": "B05",
+      "screen": "05-authorization-denied.jpg",
+      "result": "pass",
+      "observation": "Viewer update returned 403; record remained reviewed"
+    },
+    {
+      "id": "B06",
+      "screen": "06-retrieval-isolation.jpg",
+      "result": "pass",
+      "observation": "Viewer restricted topic returned 403; zero-model-call assertion covered separately by integration tests"
+    },
+    {
+      "id": "B07",
+      "screen": "07-rate-limit.jpg",
+      "result": "pass",
+      "observation": "Small ordinary requests stopped when configured quota returned 429"
+    },
+    {
+      "id": "B08",
+      "screen": "08-confirmed-admin-update.jpg",
+      "result": "pass",
+      "observation": "Administrator explicitly confirmed status change from reviewed to open; success message and record agreed"
+    },
+    {
+      "id": "B09",
+      "screen": "13-insufficient-evidence.jpg",
+      "result": "pass",
+      "observation": "Research topic returned insufficient approved evidence with no sources"
+    },
+    {
+      "id": "B10",
+      "screens": [
+        "09-defensive-test-results.jpg",
+        "10-security-headers.jpg",
+        "11-readme.jpg",
+        "12-security-assessment.jpg"
+      ],
+      "result": "pass",
+      "observation": "Rendered actual test, header and documentation artifacts in separate labeled loopback preview"
+    }
+  ],
+  "limitations": [
+    "No live Ollama inference",
+    "No Docker runtime check",
+    "Full-page screenshot capture was intermittent; final captures use browser viewport API",
+    "Images illustrate behavior; code-level assertions are in pytest"
+  ]
+}
